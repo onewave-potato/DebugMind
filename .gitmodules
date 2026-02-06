@@ -1,0 +1,6 @@
+[submodule "debug-mind-front"]
+	path = debug-mind-front
+	url = https://github.com/onewave-potato/debug-mind-front.git
+[submodule "debug-mind-back"]
+	path = debug-mind-back
+	url = https://github.com/onewave-potato/debug-mind-back.git
